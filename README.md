@@ -31,4 +31,17 @@ An AI-powered SQL Query Generator built using Streamlit, Ollama (Llama 3), and M
 Install dependencies:
 
 ```bash
+## Configuration
+
+Before running the project, update the MySQL credentials in the code according to your local setup.
+
+Example:
+
+```python
+host="localhost"
+user="root"
+password="YOUR_PASSWORD"
+database="ai_sql_db"
+```
+
 pip install -r requirements.txt
