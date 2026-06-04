@@ -8,7 +8,7 @@ def get_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="akshit07",
+        password="YOUR_PASSWORD",
         database="ai_sql_db"
     )
 
